@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Times New Roman", serif;
+    background-color: white;
+}
+
+.container {
+    border: 2px solid black;
+    padding: 6px;
+    min-height: 170px;
+}
+
+header {
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+}
+
+header span {
+    color: red;
+}
+
+nav {
+    margin-top: 14px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: darkblue;
+    padding: 10px 6px;
+    margin-right: 8px;
+}
+
+.menu1 a {
+    background-color: lightblue;
+}
+
+.menu2 {
+    margin-top: 8px;
+}
+
+.menu2 a {
+    background-color: lightgreen;
+}
+
+.menu1 a:hover {
+    background-color: dodgerblue;
+    color: white;
+}
+
+.menu2 a:hover {
+    background-color: green;
+    color: white;
+}
